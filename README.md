@@ -1,4 +1,4 @@
-# Car Service Center - Software Engineering 1 and 2
+# Car Service Center 
 
 This repository presents a complete Software Engineering 1 and Software Engineering 2 case study for a Car Service Center system. It combines requirements engineering, UML modeling, architecture design, Java implementation, JSP/Servlet web development, database access, and test artifacts in one organized GitHub-ready structure.
 
